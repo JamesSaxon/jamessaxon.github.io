@@ -46,6 +46,7 @@ defaults:
 header_pages:
   - posts.md
   - academic.md
+  - districting.md
   - art.md
 
 permalink: /:year/:month/:day/:title.html
