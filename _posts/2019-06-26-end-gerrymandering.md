@@ -3,7 +3,7 @@ layout: post
 author: Jamie Saxon
 title:  End Gerrymandering through Congress, not the Courts
 date:   2019-06-26
-categories: gerrymandering
+categories: districting
 ---
 
 The Supreme Court will rule tomorrow on two egregiously gerrymandered Congressional districts — one Democratic and the other Republican, from Maryland and North Carolina. Gerrymandering distorts democracy and it’s easy to hate. But the ubiquitous calls from editorial boards, citizens, and scholars for the Supreme Court justices to simply “fix” the issue are misplaced. Congress — not the Court — is the proper venue for this debate. Congress has the power to end partisan gerrymandering of Congressional districts and formulate better solutions. Congress has used that power successfully in the past. This history has been forgotten to our peril.

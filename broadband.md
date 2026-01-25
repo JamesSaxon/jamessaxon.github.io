@@ -3,6 +3,6 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 layout: category
 category: broadband
-title: Broadband
+title: Posts on Internet Access and Measurement
 list_title: Posts on Internet Access and Measurement
 ---

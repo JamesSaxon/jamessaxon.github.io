@@ -28,13 +28,13 @@ I finished about 2/3 of the tour (65 mi) before it got cold
 
 Along the inland segments, the wildlife is spectacular, 
   and the map below shows some of my pictures from the first five segments (click on the
-<img src="https://saxon.cdac.uchicago.edu/~jsaxon/kayak/attraction-11.svg" height=15px />'s).
+<img src="/assets/kayak_map/attraction-11.svg" height=15px />'s).
 If you're just looking for a relaxing paddle,
   I'd recommend Columbia Woods or the Jackson Park Lagoon,
   both of which have excellent wildlife and no large crafts to compete with.
 
 <figure>
-<embed src="https://saxon.cdac.uchicago.edu/~jsaxon/kayak/" style="padding: 20px 0 0 0; width:100%; height: 85vh;">
+<embed src="/assets/kayak_map/" style="padding: 20px 0 0 0; width:100%; height: 85vh;">
 <figcaption>
 Few access points are included along the lakefront, since the beaches are "fairly obvious."
 <em>Please</em> mind the aeration points / hazards.

@@ -1,0 +1,32 @@
+{
+"type": "FeatureCollection",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "n": 0, "file": "IMG_20200905_151331.jpg", "comment": "Stony Ford Canoe Launch at Ottawa Trail Woods, along 'Historic' US 66." }, "geometry": { "type": "Point", "coordinates": [ -87.809745669364929, 41.81379446807054 ] } },
+{ "type": "Feature", "properties": { "n": 1, "file": "_1090670.jpg", "comment": "Blue Heron..." }, "geometry": { "type": "Point", "coordinates": [ -87.810148000717163, 41.808396692341425 ] } },
+{ "type": "Feature", "properties": { "n": 2, "file": "_1090673.jpg", "comment": "in flight..." }, "geometry": { "type": "Point", "coordinates": [ -87.810641527175918, 41.807317082614425 ] } },
+{ "type": "Feature", "properties": { "n": 3, "file": "_1090675.jpg", "comment": "Egret ..." }, "geometry": { "type": "Point", "coordinates": [ -87.814986705780044, 41.800783056270497 ] } },
+{ "type": "Feature", "properties": { "n": 4, "file": "_1090680.jpg", "comment": "Egret ... did not want to be pursued!" }, "geometry": { "type": "Point", "coordinates": [ -87.818870544433594, 41.798271637554457 ] } },
+{ "type": "Feature", "properties": { "n": 5, "file": "_1090686.jpg", "comment": "Blue heron..." }, "geometry": { "type": "Point", "coordinates": [ -87.82729272444719, 41.789493768252704 ] } },
+{ "type": "Feature", "properties": { "n": 6, "file": "_1090689.jpg", "comment": "Blue heron ... taking flight." }, "geometry": { "type": "Point", "coordinates": [ -87.827459625967307, 41.789227915460856 ] } },
+{ "type": "Feature", "properties": { "n": 7, "file": "_1090698.jpg", "comment": "A flock of geese." }, "geometry": { "type": "Point", "coordinates": [ -87.835307121276855, 41.782081022581998 ] } },
+{ "type": "Feature", "properties": { "n": 8, "file": "_1090706.jpg", "comment": "Cormorant!" }, "geometry": { "type": "Point", "coordinates": [ -87.836852073669448, 41.780800957665683 ] } },
+{ "type": "Feature", "properties": { "n": 9, "file": "_1090710.jpg", "comment": "Ducks on land!" }, "geometry": { "type": "Point", "coordinates": [ -87.838461399078369, 41.779936899401605 ] } },
+{ "type": "Feature", "properties": { "n": 10, "file": "_1090713.jpg", "comment": "Ducks in flight!" }, "geometry": { "type": "Point", "coordinates": [ -87.839083671569838, 41.778848809470475 ] } },
+{ "type": "Feature", "properties": { "n": 11, "file": "_1090714.jpg", "comment": "Ripples.  Adjacent to the mighty McCook Reservoir." }, "geometry": { "type": "Point", "coordinates": [ -87.845649719238295, 41.771679755499946 ] } },
+{ "type": "Feature", "properties": { "n": 12, "file": "20200905_163249.jpg", "comment": "The Stevenson Expressway" }, "geometry": { "type": "Point", "coordinates": [ -87.851877808570862, 41.764421872454768 ] } },
+{ "type": "Feature", "properties": { "n": 13, "file": "20200905_163353.jpg", "comment": "Looking back at the corridor that the Des Plaines River 'shares' with the Stevenson Expressway &mdash; note light poles.  To my surprise, the birds seemed more bothered by me (at least in the moment) than by the highway noise." }, "geometry": { "type": "Point", "coordinates": [ -87.851877808570862, 41.764421872454768 ] } },
+{ "type": "Feature", "properties": { "n": 14, "file": "20200905_163606.jpg", "comment": "The River is hardly noticeable from above but the six lanes of the Stevenson is some pretty impressive infrastructure as seen from below." }, "geometry": { "type": "Point", "coordinates": [ -87.852108478546143, 41.764129779489792 ] } },
+{ "type": "Feature", "properties": { "n": 15, "file": "20200905_163835.jpg", "comment": "Looking back at the Stevenson." }, "geometry": { "type": "Point", "coordinates": [ -87.853513956069946, 41.762457221563686 ] } },
+{ "type": "Feature", "properties": { "n": 16, "file": "_1090719.jpg", "comment": "Santa Fe Praire Preserve, from the river." }, "geometry": { "type": "Point", "coordinates": [ -87.857687473297119, 41.757303228261435 ] } },
+{ "type": "Feature", "properties": { "n": 17, "file": "20200905_165014.jpg", "comment": "Caboose of the Atchison, Topeka and Santa Fe (ATSF \/ Santa Fe) railroad, as a a visitor's center for the SF prairie." }, "geometry": { "type": "Point", "coordinates": [ -87.858341932296753, 41.757267212876741 ] } },
+{ "type": "Feature", "properties": { "n": 18, "file": "20200905_165256.jpg", "comment": "The (tiny!) rare, gravel prairie is hemmed in by industry, a BNSF intermodal facility and the Stevenson." }, "geometry": { "type": "Point", "coordinates": [ -87.858824729919448, 41.757563338772954 ] } },
+{ "type": "Feature", "properties": { "n": 19, "file": "20200905_165432.jpg", "comment": "With sincere apologies to the remnant ecosystem (background), the caboose was cool. :-\/" }, "geometry": { "type": "Point", "coordinates": [ -87.858679890632644, 41.757023108070065 ] } },
+{ "type": "Feature", "properties": { "n": 20, "file": "_1090730.jpg", "comment": "Egrets in flight" }, "geometry": { "type": "Point", "coordinates": [ -87.870250940322876, 41.745196919083185 ] } },
+{ "type": "Feature", "properties": { "n": 21, "file": "20200905_172843.jpg", "comment": "Columbia Woods or  bit after." }, "geometry": { "type": "Point", "coordinates": [ -87.8968745470047, 41.72552179949389 ] } },
+{ "type": "Feature", "properties": { "n": 22, "file": "20200905_180551.jpg", "comment": "An abortive attempt to portage from the Des Plaines River to the Chicago Sanitary and Ship Canal (canal walls too high!)." }, "geometry": { "type": "Point", "coordinates": [ -87.907822707896983, 41.719564815471252 ] } },
+{ "type": "Feature", "properties": { "n": 23, "file": "20200905_180604.jpg", "comment": "Given that the sun was already setting, I probably should have gotten off the river at this point..." }, "geometry": { "type": "Point", "coordinates": [ -87.907822707896983, 41.719564815471252 ] } },
+{ "type": "Feature", "properties": { "n": 24, "file": "20200905_181753.jpg", "comment": "Back on the river." }, "geometry": { "type": "Point", "coordinates": [ -87.907822707896983, 41.719564815471252 ] } },
+{ "type": "Feature", "properties": { "n": 25, "file": "_1090737.jpg", "comment": "Cormorants" }, "geometry": { "type": "Point", "coordinates": [ -87.926561196744899, 41.712837298481389 ] } }
+]
+}

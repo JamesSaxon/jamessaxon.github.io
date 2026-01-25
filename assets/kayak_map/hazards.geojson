@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Devon St Aeration System" }, "geometry": { "type": "Point", "coordinates": [ -87.71062, 41.99695 ] } },
+{ "type": "Feature", "properties": { "name": "Webster Avenue In-Stream Aeration System" }, "geometry": { "type": "Point", "coordinates": [ -87.66786, 41.92156 ] } }
+]
+}

@@ -1,0 +1,30 @@
+{
+"type": "FeatureCollection",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Promontory Point", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.57853, 41.7947 ] } },
+{ "type": "Feature", "properties": { "name": "136th Street", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.56217, 41.64819 ] } },
+{ "type": "Feature", "properties": { "name": "Beaubien Woods", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.59097, 41.65014 ] } },
+{ "type": "Feature", "properties": { "name": "Worth Boat Launch at Altman Park", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.80289, 41.67943 ] } },
+{ "type": "Feature", "properties": { "name": "Alsip Boat Launch", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.75592, 41.66553 ] } },
+{ "type": "Feature", "properties": { "name": "Willow Springs Rd Bridge (North Bank)", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.87486, 41.6882 ] } },
+{ "type": "Feature", "properties": { "name": "Little Calumet Boat Launch", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.65993, 41.65167 ] } },
+{ "type": "Feature", "properties": { "name": "Stony Ford Canoe Launch at Ottawa Woods", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.80967, 41.8138 ] } },
+{ "type": "Feature", "properties": { "name": "Kingery Highway \/ IL 83 Bridge", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.94225, 41.70452 ] } },
+{ "type": "Feature", "properties": { "name": "9950 S Madison St (Chicago Rowing Foundation)", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.93356, 41.70939 ] } },
+{ "type": "Feature", "properties": { "name": "Columbia Woods Canoe Launch", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.88914, 41.73053 ] } },
+{ "type": "Feature", "properties": { "name": "Gillson Park", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.6845, 42.07975 ] } },
+{ "type": "Feature", "properties": { "name": "Clark Park Boat Launch", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.69508, 41.94317 ] } },
+{ "type": "Feature", "properties": { "name": "Ping Tom Park", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.63517, 41.85682 ] } },
+{ "type": "Feature", "properties": { "name": "Richard J Daley Park", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.68651, 41.83694 ] } },
+{ "type": "Feature", "properties": { "name": "Park 571", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.66359, 41.84361 ] } },
+{ "type": "Feature", "properties": { "name": "River Park Boat Launch (West Bank)", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.70422, 41.9731 ] } },
+{ "type": "Feature", "properties": { "name": "North Chicago River Kayak Launch", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.71006, 41.99289 ] } },
+{ "type": "Feature", "properties": { "name": "Oakton Street (East Bank)", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.70978, 42.0279 ] } },
+{ "type": "Feature", "properties": { "name": "1501 N Magnolia (Kayak Chicago -- Fee!)", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.65843, 41.90955 ] } },
+{ "type": "Feature", "properties": { "name": "Job Corps River Bank", "verified": false }, "geometry": { "type": "Point", "coordinates": [ -87.71351, 41.82933 ] } },
+{ "type": "Feature", "properties": { "name": "Service Road at 1st Ave", "verified": false }, "geometry": { "type": "Point", "coordinates": [ -87.81607, 41.79281 ] } },
+{ "type": "Feature", "properties": { "name": "Ladd Arboretum", "verified": false }, "geometry": { "type": "Point", "coordinates": [ -87.70163, 42.05594 ] } },
+{ "type": "Feature", "properties": { "name": "Santa Fe Prairie", "verified": true }, "geometry": { "type": "Point", "coordinates": [ -87.85804, 41.75724 ] } }
+]
+}
