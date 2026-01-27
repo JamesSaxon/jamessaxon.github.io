@@ -20,7 +20,7 @@ I started working on the [ATLAS experiment][atlas] as a high school student in 2
   and spent many years building electronics, writing firmware, and commissioning large data systems.
 <!-- I have worked with large datasets since 2009. -->
 As a graduate student at the University of Pennsylvania,
-  I made [noteworthy][us-atlas] [contributions][atlas-thesis])
+  I made [noteworthy][us-atlas] [contributions][atlas-thesis]
   to the discovery and first measurements of the Higgs boson.
 
 I then spent eight years as a researcher the University of Chicago.
