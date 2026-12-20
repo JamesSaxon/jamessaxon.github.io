@@ -95,8 +95,8 @@ The Supreme Court has thrown responsibility for fair districts squarely in the l
     m.getPane('labels').style.pointerEvents = 'none';
 
     L.control.attribution({position: 'bottomleft'}).addTo(m);
-    L.tileLayer('https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_all/{z}/{x}/{y}{r}.png').addTo(m);
-    L.tileLayer('https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_only_labels/{z}/{x}/{y}{r}.png', {pane: 'labels'}).addTo(m);
+    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key={{ site.carto_basemaps_key }}').addTo(m);
+    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_only_labels/{z}/{x}/{y}{r}.png?key={{ site.carto_basemaps_key }}', {pane: 'labels'}).addTo(m);
 
   } );
 

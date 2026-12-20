@@ -1,3 +1,6 @@
+---
+# Front matter (empty) so Jekyll fills in the CARTO key from _config.yml.
+---
 var pt_style = {
   radius: 4,
   fillColor: "#FFF",
@@ -37,8 +40,8 @@ map.createPane('labels');
 map.getPane('labels').style.zIndex = 650;
 map.getPane('labels').style.pointerEvents = 'none';
 
-var base   = L.tileLayer('https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_nolabels/{z}/{x}/{y}{r}.png').addTo(map);
-var labels = L.tileLayer('https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_only_labels/{z}/{x}/{y}{r}.png', {pane: 'labels'}).addTo(map);
+var base   = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png?key={{ site.carto_basemaps_key }}').addTo(map);
+var labels = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_only_labels/{z}/{x}/{y}{r}.png?key={{ site.carto_basemaps_key }}', {pane: 'labels'}).addTo(map);
 
 
 var paths  = new L.GeoJSON.AJAX("/assets/kayak_map/kayak.geojson", {style : line_style});

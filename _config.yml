@@ -51,6 +51,12 @@ header_pages:
 
 permalink: /:year/:month/:day/:title.html
 
+# CARTO basemap tiles (park use, districting communities and kayak maps).
+# Paste the domain-restricted CARTO API key here, in place of CARTO_API_KEY_HERE.
+# Every map reads it from this one line. Browsers will see it in tile URLs;
+# the domain restriction on the CARTO side is what protects it.
+carto_basemaps_key: CARTO_API_KEY_HERE
+
 # google_analytics: UA-123686738-1
 
 # Exclude from processing.
