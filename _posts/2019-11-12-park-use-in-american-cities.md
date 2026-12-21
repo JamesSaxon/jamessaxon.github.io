@@ -67,7 +67,7 @@ For more details&nbsp;&mdash; but still less than the paper!&nbsp;&mdash; see th
   } );
 
   var variable = "npark_Q";
-  var baseP        = L.tileLayer('https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_all/{z}/{x}/{y}{r}.png').addTo(mapP);
+  var baseP        = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key={{ site.carto_basemaps_key }}').addTo(mapP);
   var geojsonP     = new L.GeoJSON.AJAX("/assets/park_use_map/new_york.geojson", {style : style, onEachFeature : onEachFeature})
 
   geojsonP.addTo(mapP);
@@ -78,7 +78,7 @@ For more details&nbsp;&mdash; but still less than the paper!&nbsp;&mdash; see th
 
   });
 
-  var baseP_labels = L.tileLayer('https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_only_labels/{z}/{x}/{y}{r}.png',
+  var baseP_labels = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_only_labels/{z}/{x}/{y}{r}.png?key={{ site.carto_basemaps_key }}',
                                  {pane: 'labels'}).addTo(mapP);
 
   var legend = L.control({position: 'topleft'});
