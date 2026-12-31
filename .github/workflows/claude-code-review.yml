@@ -12,11 +12,9 @@ on:
 
 jobs:
   claude-review:
-    # Optional: Filter by PR author
-    # if: |
-    #   github.event.pull_request.user.login == 'external-contributor' ||
-    #   github.event.pull_request.user.login == 'new-developer' ||
-    #   github.event.pull_request.author_association == 'FIRST_TIME_CONTRIBUTOR'
+    # Skips PRs opened by a Claude Code session, whose descriptions end with a
+    # "[Claude Code](https://claude.…)" footer.
+    if: ${{ !contains(github.event.pull_request.body, '[Claude Code](https://claude.') }}
 
     runs-on: ubuntu-latest
     permissions:
